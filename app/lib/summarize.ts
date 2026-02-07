@@ -66,14 +66,14 @@ Return in this exact JSON format:
 Focus on actionable insights and concrete answers${userQuery ? ' to the user\'s query' : ''}. Keep bullets concise but substantive. Only return the JSON object, nothing else.`;
 
     const completion = await openai.chat.completions.create({
-      model: "gpt-3.5-turbo",
+      model: "gpt-4o-mini",
       messages: [
         {
           role: "user",
           content: prompt
         }
       ],
-      max_tokens: 200,
+      max_tokens: 400,
       temperature: 0.3,
     });
 
